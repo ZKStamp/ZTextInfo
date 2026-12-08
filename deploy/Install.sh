@@ -11,9 +11,9 @@ WORK=$(mktemp -d)
 trap 'rm -rf "$WORK"' EXIT
 
 cat > "$WORK/SHA256SUMS" <<'SUMS'
-436938ce33277cd6b994203aa370354885ae0a5e514bedf714255fd7bb382401  server/ZTextInfoServer.py
+6a4e4319424a706a579c46c27fe6ccd76236e2a518c9ddaea9ea8c33467628ad  server/ZTextInfoServer.py
 45283d1a67eb9add0ae69250d224b8291f1b88cb8137d69bf7bd9c1392c3bf26  server/PriceCheck.py
-d10790071164e848f4f85908bda343bbf84cf38fd696d4a72f40483e5ec5a533  data/ZTextFacts.json
+4ed8959ead81963fa1faa4b96fb797445b7e384c4bcd34971bfdacafdfdae948  data/ZTextFacts.json
 66964baf0d685db28d1020dafd00b4e2ff5a73d5580ddbe9267f6a99b84702c5  deploy/llms.txt
 e76018dc53c2a4bce803a13410194992eecfe735e71319a5a2326877c3a6303e  deploy/nginx/ztextinfo.conf
 d420506afee1af5ed88b419403f3a222afc28a4295482a59a39f3c4e04f28d75  deploy/systemd/ZTextInfo.service

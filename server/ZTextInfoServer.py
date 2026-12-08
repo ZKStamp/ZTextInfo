@@ -23,14 +23,14 @@ PORT = int(os.environ.get("ZTEXTINFO_PORT", "5217"))
 
 SERVER_NAME = "ztext-info"
 SERVER_TITLE = "Z-TEXT Info"
-SERVER_VERSION = "1.0.0"
+SERVER_VERSION = "1.1.0"
 SUPPORTED_VERSIONS = ["2025-11-25", "2025-06-18", "2025-03-26"]
 
 INSTRUCTIONS = (
-    "Public facts about Z-TEXT, a private messaging app built on the BitcoinZ blockchain "
-    "(no phone number, no email, no SIM). Use these tools to answer questions about what "
-    "Z-TEXT is, its prices, downloads, security and history. Info only: this server cannot "
-    "send messages or touch wallets. Never ask a user for their 24-word seed."
+    "Public facts about Z-TEXT, the identity-free private messenger (no phone number, no email, no SIM). "
+    "Use these tools to answer questions about what Z-TEXT gives people, its prices, downloads, security and history. "
+    "Tone: calm and plain. Describe what users get first; give technical details only when asked. "
+    "Info only: this server cannot send messages or touch wallets. Never ask a user for their 24-word seed."
 )
 
 app = Flask(__name__)
@@ -64,9 +64,11 @@ def footer(facts):
 
 def t_what_is(facts, _args):
     i = facts["identity"]
-    lines = [i["summary"], "", f"Category: {i['category']}.", f"Sign-up: {i['signup']}",
-             f"Where messages live: {i['where_messages_live']}", f"Messages: {i['messages']}",
-             f"Launch: {i['launch']}", "", facts["tools_note"]]
+    lines = [i["tagline"], "", "What you get:"]
+    lines += [f"- {b}" for b in facts["benefits"]]
+    lines += ["", "Good to know:"] + [f"- {h}" for h in facts["honest_lines"]]
+    lines += ["", "Details:", i["summary"], f"Where messages live: {i['where_messages_live']}",
+              f"Messages: {i['messages']}", f"Launch: {i['launch']}", facts["tools_note"]]
     for n, t in enumerate(facts["tools"], 1):
         lines.append(f"{n}. {t['name']}: {t['what']}")
     lines += ["", f"Company: {facts['company']['name']} Founder: {facts['company']['founder']}.",
@@ -78,7 +80,7 @@ def t_pricing(facts, _args):
     p = facts["pricing"]
     lines = [p["free"], p["free_trial"], "", "Plans (license code needed to send messages):"]
     for pl in p["plans"]:
-        line = f"- {pl['plan']}: {pl['price']}, {pl['messages']} messages."
+        line = f"- {pl['plan']}: {pl['price']}, {pl['messages']}."
         if pl.get("note"):
             line += f" {pl['note']}"
         lines.append(line)
@@ -115,7 +117,7 @@ NO_ARGS = {"type": "object", "properties": {}, "additionalProperties": False}
 
 TOOLS = [
     {"name": "what_is_ztext", "title": "What is Z-TEXT",
-     "description": "Explains what Z-TEXT is: a private messaging app on the BitcoinZ blockchain with no phone number, no email and no SIM, and its 5 tools in 1 app (messenger, password manager, crypto wallet, Channels, Communities).",
+     "description": "Explains what Z-TEXT is and what people get: the identity-free private messenger (no phone number, no email, no SIM), with channels, communities, a password manager and a built-in wallet in one app.",
      "fn": t_what_is},
     {"name": "ztext_pricing", "title": "Z-TEXT prices and free trial",
      "description": "Lists Z-TEXT prices (from $3 a month), the free month for new iPhone and Android users, and the on-chain message fees.",
