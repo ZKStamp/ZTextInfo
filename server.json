@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.ZKStamp/ztext-info",
+  "title": "Z-TEXT Info",
+  "description": "Read-only facts about Z-TEXT, the identity-free private messenger: prices, downloads, safety.",
+  "repository": {
+    "url": "https://github.com/ZKStamp/ZTextInfo",
+    "source": "github"
+  },
+  "websiteUrl": "https://z-text.org/facts/",
+  "version": "1.1.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.z-text.org/mcp/v1"
+    }
+  ]
+}

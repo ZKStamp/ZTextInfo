@@ -31,3 +31,7 @@ Python 3 + Flask. `deploy/Install.sh <owner/repo> <commit>` downloads every file
 ## License
 
 MIT
+
+## MCP Registry
+
+Listed in the official MCP Registry as `io.github.ZKStamp/ztext-info` (see `server.json`). Publish with the "Publish to MCP Registry" GitHub Action.

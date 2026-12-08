@@ -66,7 +66,7 @@ echo "== 6/6 Tests"
 sleep 2
 systemctl start ZTextInfoPriceCheck.service || true
 if curl -fsS -m 10 http://127.0.0.1:5217/health >/dev/null; then echo "   server: OK"; else echo "   server: FAIL"; fi
-curl -fsS -m 10 -H "Host: mcp.z-text.org" -H "Content-Type: application/json" -X POST http://127.0.0.1/mcp/v1 \
+curl -fsS -L --post301 --post302 -m 20 -H "Host: mcp.z-text.org" -H "Content-Type: application/json" -X POST http://127.0.0.1/mcp/v1 \
   -d '{"jsonrpc":"2.0","id":1,"method":"tools/list"}' | grep -q what_is_ztext && echo "   nginx + MCP: OK" || echo "   nginx + MCP: FAIL"
 cat /var/lib/ztextinfo/PriceStatus.json 2>/dev/null && echo
 echo "ALL DONE"
