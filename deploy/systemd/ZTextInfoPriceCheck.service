@@ -1,0 +1,16 @@
+[Unit]
+Description=Z-TEXT Info daily price check
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+User=ztextinfo
+Group=ztextinfo
+ExecStart=/usr/bin/python3 /opt/ztextinfo/server/PriceCheck.py
+NoNewPrivileges=true
+ProtectSystem=strict
+ProtectHome=true
+PrivateTmp=true
+ReadOnlyPaths=/opt/ztextinfo
+StateDirectory=ztextinfo

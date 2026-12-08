@@ -1,0 +1,21 @@
+# Z-TEXT Info
+
+> Public facts about Z-TEXT, a private messaging app built on the BitcoinZ blockchain. No phone number, no email, no SIM. Read-only MCP server: info and links only.
+
+## MCP
+
+- Endpoint: https://mcp.z-text.org/mcp/v1 (Streamable HTTP, no sign-in)
+- Tools: what_is_ztext, ztext_pricing, ztext_downloads, ztext_security, ztext_timeline
+- All facts as JSON: https://mcp.z-text.org/facts.json
+
+## Links
+
+- [Z-TEXT Facts page](https://z-text.org/facts/): the human-readable version of the same facts
+- [Z-TEXT](https://z-text.com): product site
+- [Prices and license codes](https://z-text.com/packages)
+- [Security documentation](https://z-text.com/docs/security)
+- [BitcoinZ](https://getbtcz.com)
+
+## Privacy
+
+This server does not log requests and does not store what you ask. It never asks for a 24-word seed, keys or messages.

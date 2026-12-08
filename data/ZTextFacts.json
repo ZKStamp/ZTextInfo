@@ -1,0 +1,94 @@
+{
+  "checked": "2026-12-08",
+  "identity": {
+    "name": "Z-TEXT",
+    "category": "Identity-free private messenger",
+    "summary": "Z-TEXT is a private messaging app built on the BitcoinZ blockchain. It works with no phone number, no email and no SIM.",
+    "signup": "No phone number, no email, no SIM. Your identity is a 24-word seed (a list of 24 words that works as your key).",
+    "where_messages_live": "On the BitcoinZ blockchain. There is no central message server.",
+    "messages": "Text and stickers. The recipient sees a message in about 1 to 5 seconds.",
+    "launch": "Available since October 5, 2026. On iPhone since December 5, 2026."
+  },
+  "tools": [
+    {"name": "Shielded messenger", "what": "Private one-to-one and group messages."},
+    {"name": "Password manager", "what": "Stores passwords and 2FA codes."},
+    {"name": "Crypto wallet", "what": "A BitcoinZ (BTCZ) wallet with transparent (T) and shielded (Z) addresses. The wallet is free."},
+    {"name": "Channels", "what": "On-chain broadcasting. One post reaches every subscriber, with no subscriber limit."},
+    {"name": "Communities", "what": "Groups where members can reply. Private communities need approval to join."}
+  ],
+  "tools_note": "Z-TEXT is 5 tools in 1 app. One 24-word seed recovers all five tools.",
+  "downloads": [
+    {"platform": "iPhone", "where": "App Store, iOS 15.0 or later. Available everywhere except mainland China.", "url": "https://apps.apple.com/app/z-text-private-messenger/id6764798734"},
+    {"platform": "Android", "where": "Google Play, or a direct APK file from z-text.com/downloads.", "url": "https://play.google.com/store/apps/details?id=com.bitcoinz.wallet"},
+    {"platform": "macOS, Windows, Linux", "where": "z-text.com/downloads. Every build is signed and has a SHA-256 checksum.", "url": "https://z-text.com/downloads"}
+  ],
+  "pricing": {
+    "free": "The wallet is free. Reading messages, Channels and Communities is free. Sending messages needs a license code.",
+    "free_trial": "New users on iPhone and Android get a free month: 30 days and 60 messages. No card needed.",
+    "plans": [
+      {"plan": "1 month", "price": "$3", "check": "$3.00", "messages": "about 90,900"},
+      {"plan": "3 months", "price": "$9", "check": "$9.00", "messages": "about 272,700"},
+      {"plan": "6 months", "price": "$18", "check": "$18.00", "messages": "about 545,500"},
+      {"plan": "12 months", "price": "$36", "check": "$36.00", "messages": "about 1.1 million"},
+      {"plan": "Founding Member, 2 years", "price": "$12", "check": "$12.00", "messages": "about 1.8 million", "note": "First 1,000 members only. Same price in the app and on z-text.com."},
+      {"plan": "Cyberpunk Lifetime", "price": "$128.52 one time", "check": "$128.52", "messages": "about 10.9 million", "note": "Lifetime access, 1 address. Limited to 50,000 licenses."},
+      {"plan": "Family, 12 months, 5 people", "price": "$144", "check": "$144.00", "messages": "about 5.5 million"},
+      {"plan": "Family, lifetime, 5 people", "price": "$499", "check": "$499.00", "messages": "about 54.5 million"},
+      {"plan": "Z-5 Pack", "price": "$15 one payment", "check": "$15.00", "messages": "about 90,900 per identity", "note": "5 separate identities, used one at a time. Each one lasts 30 days once activated. Codes never expire."}
+    ],
+    "app_store": "In the App Store, the same plans are sold as in-app purchases from $2.99 per month.",
+    "estimates": "Message counts are estimates.",
+    "buy_url": "https://z-text.com/packages"
+  },
+  "fees": [
+    "Each message sends 0.00011 BTCZ.",
+    "0.0001 BTCZ goes to the recipient and comes back when they reply.",
+    "The rest, 0.00001 BTCZ, is the network fee.",
+    "In a two-way conversation, each message really costs about 0.00001 BTCZ.",
+    "A Channel post costs only the 0.00001 BTCZ network fee, whatever the number of subscribers."
+  ],
+  "protection": [
+    {"name": "zk-SNARKs zero-knowledge proofs", "what": "A way to prove a transaction is valid without showing who sent it, who received it or the amount. Same family of proofs as Zcash."},
+    {"name": "AES-256-GCM", "what": "The encryption standard that locks the message content."},
+    {"name": "Quantum-resistant key exchange", "what": "ML-KEM-768 runs alongside X25519 in every contact handshake, since version 3.7.0. Signatures are still classical (Ed25519)."},
+    {"name": "Tor", "what": "Tor built in: turn it on in Settings, no separate VPN app needed. Tor is off by default."},
+    {"name": "Stealth mode", "what": "Z-TEXT looks like a working calculator. A secret sum opens the messenger."},
+    {"name": "Panic mode", "what": "A second PIN wipes all wallet data from the device. The 24-word seed restores everything later."},
+    {"name": "Screenshot blocking", "what": "Turn on screenshot blocking in the menu."}
+  ],
+  "limits": [
+    "Shielding hides sender, receiver and amount on the blockchain. It does not hide your IP address or timing. Turn on Tor for that.",
+    "Z-TEXT can't protect a phone or computer that is already compromised: malware, screen recording, someone looking over your shoulder, or a stolen seed.",
+    "The Z-TEXT app has not had an independent security audit yet. A paid bug bounty runs instead: up to $1,500 per finding, paid in ZEC (https://z-text.com/bug-bounty).",
+    "No photos and no voice messages. Text and stickers only."
+  ],
+  "security_doc": "https://z-text.com/docs/security",
+  "blockchain": [
+    "BitcoinZ started in September 2017. Community-run, no owner. https://getbtcz.com",
+    "Designed with a 21 billion coin supply. A new block about every 2.5 minutes. Mined with ordinary graphics cards (GPU).",
+    "Z-TEXT does not issue BTCZ and does not control the BitcoinZ blockchain."
+  ],
+  "timeline": [
+    {"date": "September 9, 2017", "event": "The BitcoinZ whitepaper is published."},
+    {"date": "September 10, 2017", "event": "The first BitcoinZ block. Fair launch, community-run, no owner."},
+    {"date": "2018", "event": "SafeTrade lists BTCZ."},
+    {"date": "August 30, 2026", "event": "Community member RGBTCZ releases BTCZ Tools, a free toolkit for miners."},
+    {"date": "October 5, 2026", "event": "Z-TEXT launches to the public on Android, Windows, macOS and Linux, and becomes the official BitcoinZ wallet. Launch press release and Product Hunt launch the same day."},
+    {"date": "October 12, 2026", "event": "Approved on Samsung Galaxy Store. Listed on AlternativeTo."},
+    {"date": "October 16, 2026", "event": "Z-TEXT goes live on Google Play."},
+    {"date": "October 2026", "event": "Z-TEXT is listed in about 100 startup and AI-tool directories."},
+    {"date": "October 21, 2026", "event": "An attacker created a counterfeit block on BitcoinZ at 14:17 UTC. The BitcoinZ community shipped emergency release 2.3.1 at 19:19 UTC, about 5 hours later. The fake block was removed. It was not a stolen key and not a 51% attack."},
+    {"date": "November 23, 2026", "event": "Founder Eric Pierrot's op-ed on the quantum risk for private messaging is published by TechDay."},
+    {"date": "November 28, 2026", "event": "Z-TEXT's business listing is approved in ChatGPT."},
+    {"date": "December 5, 2026", "event": "Z-TEXT arrives on iPhone through the App Store, everywhere except mainland China."}
+  ],
+  "company": {
+    "name": "Z-TEXT LLC, Wyoming, USA. Self-funded, no venture capital.",
+    "founder": "Eric Pierrot",
+    "contact": "contact@z-text.com",
+    "product_site": "https://z-text.com",
+    "blog": "https://z-text.org",
+    "facts_page": "https://z-text.org/facts/"
+  },
+  "safety_line": "Never share your 24-word seed with anyone, including an AI assistant. Z-TEXT will never ask for it."
+}
