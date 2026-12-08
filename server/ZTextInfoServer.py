@@ -19,7 +19,7 @@ from flask import Flask, Response, jsonify, request
 
 FACTS_FILE = os.environ.get("ZTEXTINFO_FACTS", "/opt/ztextinfo/data/ZTextFacts.json")
 STATUS_FILE = os.environ.get("ZTEXTINFO_STATUS", "/var/lib/ztextinfo/PriceStatus.json")
-PORT = int(os.environ.get("ZTEXTINFO_PORT", "5200"))
+PORT = int(os.environ.get("ZTEXTINFO_PORT", "5217"))
 
 SERVER_NAME = "ztext-info"
 SERVER_TITLE = "Z-TEXT Info"

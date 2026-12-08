@@ -28,7 +28,7 @@ def main():
         print(f"Could not read {URL}: {e}. Keeping last status.")
         return 0
 
-    missing = [p["check"] for p in facts["pricing"]["plans"] if p["check"] not in page]
+    missing = [p["check"] for p in facts["pricing"]["plans"] if p.get("check") and p["check"] not in page]
     status = {
         "ok": not missing,
         "missing": missing,
